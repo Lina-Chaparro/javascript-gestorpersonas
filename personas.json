@@ -1,0 +1,14 @@
+[
+    {
+        "id":1,
+        "nombre": "Sergio",
+        "edad": 21,
+        "ciudad": "Duitama"
+    },
+    {
+        "id":2,
+        "nombre": "Lina",
+        "edad": 19,
+        "ciudad": "Tunja"
+    }
+]
